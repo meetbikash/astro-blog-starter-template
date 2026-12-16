@@ -370,3 +370,469 @@ const locationText = "Kathmandu Valley, Nepal";
     .product-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
     .product-cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber); font-weight: 700; }
     .product-title { font-size: 21px; color: var(--wood-dark); margin: 4px 0 8px; }
+.product-desc { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; flex-grow: 1; }
+.product-price { font-size: 19px; font-weight: 700; color: var(--wood-dark); margin-bottom: 14px; }
+.product-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.btn-add {
+background: #FFF;
+border: 1px solid var(--wood-dark);
+color: var(--wood-dark);
+padding: 9px 10px;
+border-radius: 10px;
+font-size: 13px;
+font-weight: 600;
+}
+.btn-buy {
+background: var(--green-wa);
+border: none;
+color: #FFF;
+padding: 9px 10px;
+border-radius: 10px;
+font-size: 13px;
+font-weight: 600;
+}
+/* Custom Order Box */
+.custom-box {
+background: linear-gradient(135deg, var(--wood-dark), var(--wood-mid));
+color: #FFF;
+border-radius: 28px;
+padding: 44px;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 36px;
+align-items: center;
+}
+.custom-box h2 { font-size: 36px; color: #FFF; margin-bottom: 14px; }
+.custom-box p { color: rgba(254, 243, 199, 0.88); font-size: 15px; margin-bottom: 18px; }
+.custom-list { list-style: none; display: grid; gap: 10px; font-size: 14px; color: #FDE68A; }
+.custom-form {
+background: var(--bg-cream);
+color: var(--text-main);
+padding: 28px;
+border-radius: 20px;
+display: grid;
+gap: 14px;
+}
+.form-group label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 5px; color: var(--wood-dark); }
+.form-group input, .form-group select, .form-group textarea {
+width: 100%;
+padding: 10px 12px;
+border-radius: 10px;
+border: 1px solid var(--border-soft);
+background: #FFF;
+font-family: inherit;
+font-size: 14px;
+}
+/* Heritage & FAQ */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+.info-card {
+background: #FFF;
+border: 1px solid var(--border-soft);
+border-radius: 20px;
+padding: 28px;
+}
+.faq-item {
+background: #FFF;
+border: 1px solid var(--border-soft);
+border-radius: 14px;
+padding: 18px 22px;
+margin-bottom: 12px;
+}
+.faq-item summary { font-weight: 700; cursor: pointer; color: var(--wood-dark); }
+.faq-item p { margin-top: 10px; font-size: 14px; color: var(--text-muted); }
+/* Footer */
+footer {
+background: var(--wood-dark);
+color: rgba(254, 243, 199, 0.82);
+padding: 52px 0 28px;
+font-size: 14px;
+}
+.footer-grid {
+display: grid;
+grid-template-columns: 1.4fr 1fr 1fr;
+gap: 32px;
+padding-bottom: 32px;
+border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.footer-title { color: #FFF; font-size: 22px; margin-bottom: 10px; }
+.footer-links { list-style: none; display: grid; gap: 8px; }
+.footer-bottom { padding-top: 20px; display: flex; justify-content: space-between; font-size: 12px; }
+/* Cart Drawer */
+.drawer-overlay {
+position: fixed;
+inset: 0;
+background: rgba(0, 0, 0, 0.55);
+z-index: 60;
+display: none;
+justify-content: flex-end;
+}
+.drawer-overlay.open { display: flex; }
+.drawer-panel {
+width: 100%;
+max-width: 400px;
+background: var(--bg-cream);
+height: 100%;
+display: flex;
+flex-direction: column;
+padding: 24px;
+}
+.drawer-head {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-bottom: 16px;
+border-bottom: 1px solid var(--border-soft);
+}
+.drawer-items { flex-grow: 1; overflow-y: auto; padding: 16px 0; }
+.cart-row {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #FFF;
+padding: 12px;
+border-radius: 12px;
+margin-bottom: 10px;
+border: 1px solid var(--border-soft);
+}
+.qty-controls { display: flex; align-items: center; gap: 8px; }
+.qty-btn {
+width: 26px;
+height: 26px;
+border-radius: 6px;
+border: 1px solid var(--border-soft);
+background: var(--bg-cream);
+font-weight: 700;
+}
+.drawer-foot {
+border-top: 1px solid var(--border-soft);
+padding-top: 16px;
+}
+/* Floating WhatsApp */
+.wa-float {
+position: fixed;
+bottom: 22px;
+right: 22px;
+z-index: 50;
+background: var(--green-wa);
+color: #FFF;
+padding: 13px 20px;
+border-radius: 999px;
+font-weight: 700;
+font-size: 14px;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+@media (max-width: 860px) {
+.nav-links { display: none; }
+.hero-grid, .custom-box, .two-col, .footer-grid { grid-template-columns: 1fr; }
+.hero h1 { font-size: 36px; }
+.custom-box { padding: 26px; }
+}
+
+
+Handcrafted in Nepal · Custom On-Demand Wood Carving & Bulk Award Ceremony Orders · Local & Worldwide Delivery
+GHK
+
+{brandName}
+{tagline}
+
+Categories
+Catalogue & Prices
+Custom Orders
+Our Craft
+FAQ
+Bag
+0
+
+<a href={https://wa.me{whatsappNumber}?text=Namaste%20GHK%20Gharelu%20Hastakala%20Udyog!%20I%20would%20like%20to%20inquire%20about%20your%20handicrafts.} target="_blank" rel="noopener" class="btn-wa-nav">
+WhatsApp
+
+
+
+Authentic Nepali Heritage · Made in Nepal
+Timeless Nepali Woodcraft, Sacred Sculptures & Artisan Gifts
+From intricately carved Newari Tiki Jhya windows and small-to-large Goddess sculptures to eco-friendly Nepali Lokta paper, wooden keyrings, ceremony medals, and custom crafts built to your exact design.
+Browse & Buy Products
+Request Custom Craft
+
+
+
+100%
+Hand-Carved & Artisan Made
+
+
+Custom
+Made-to-Order Sizes & Designs
+
+
+Bulk & Retail
+Awards, Gifts & Export Ready
+
+
+Traditional Tiki Jhya & Sacred Art
+Seasoned Nepali Wood & Master Carving
+
+Direct Workshop Craftsmanship
+Order ready-made handicrafts online or commission bespoke sizes for homes, temples, corporate gifts, and award ceremonies.
+Explore Product Gallery →
+
+Our Specialties
+Explore Our Craft Categories
+Select a category below to filter our catalogue and place an instant order.
+01
+Tiki Jhya & Woodcraft
+Carved Newari windows, wall frames, keepsake boxes & architectural decor.
+02
+Goddess Sculptures
+Small tabletop to large temple-grade statues of Nepali deities.
+03
+Nepali Lokta Paper
+Handmade Himalayan journals, notebooks, lampshades & gift wrap.
+04
+Awards, Medals & Gifts
+Custom wooden trophies, ceremony tokens of love, medals & souvenirs.
+05
+Keyrings & Miniatures
+Hand-carved wooden keyrings, khukuri miniatures & event giveaways.
+Instant Storefront
+Product Gallery & Prices
+Add items to your bag or click Buy Now for instant WhatsApp checkout.
+All Products
+Wooden Crafts
+Goddess Sculptures
+Lokta Paper
+Awards & Medals
+Keyrings
+Bespoke Workshop
+Need a Custom Size, Deity Carving, or Event Award Order?
+We build custom products on demand based on your exact dimensions, wood choice (Sal, Sisau, Agrath), logo engraving, or ceremony schedule.
+• ✓ Custom Tiki Jhya windows & carved doors for homes and hotels
+• ✓ Small tabletop to large temple Goddess & deity sculptures
+• ✓ Personalized ceremony medals, wooden tokens of love & keyrings
+• ✓ Custom branded Nepali Lokta paper packaging & certificates
+Request a Custom Quote
+Your Name / Organization
+Craft Category
+Custom Tiki Jhya / Woodcraft
+Goddess / Deity Sculpture
+Award Ceremony Medals / Trophies
+Nepali Lokta Paper Products
+Bulk Custom Keyrings / Gifts
+
+
+Estimated Quantity / Dimensions
+Design Details & Deadline
+Send Custom Quote Request on WhatsApp
+
+
+
+About {brandName}
+Preserving Nepali Craftsmanship, Supporting Local Artisans
+is dedicated to keeping Nepal’s artistic heritage alive. Every Tiki Jhya lattice, sacred Goddess sculpture, and sheet of Himalayan Lokta paper is crafted using traditional skills passed down through generations.
+Whether you are decorating a space, honoring achievers at an award ceremony, or gifting authentic Nepali souvenirs, ordering directly from our workshop ensures genuine quality and fair artisan livelihoods.
+Common Questions
+Frequently Asked Questions
+Can I order custom sizes for Tiki Jhya or Goddess sculptures?
+Yes. We specialize in made-to-order carvings. Share your required dimensions, wood preference, or reference photo via our Custom Order form or WhatsApp for a fast quote.
+Do you supply bulk medals, awards, and keyrings for events?
+Yes! We create custom wooden trophies, engraved tokens of love, ceremony medals, and bulk keyrings for schools, corporate events, NGOs, and conferences with wholesale pricing.
+How do delivery and payment work?
+When you click Buy Now or checkout your bag, your order opens directly in WhatsApp so we can confirm delivery (Kathmandu Valley, across Nepal, or international courier) and eSewa, Khalti, bank transfer, or cash-on-delivery payment.
+{brandName}
+{tagline} — Authentic Nepali wooden carvings, Tiki Jhya windows, sacred sculptures, Lokta paper crafts, ceremony awards, and custom gifts handcrafted in Nepal.
+Quick Links
+• Product Catalogue
+• Custom Craft Request
+• About Our Workshop
+• Shipping & Orders FAQ
+Contact & Orders
+• Location: {locationText}
+• Email: <a href={mailto:${emailAddress}} style="text-decoration:underline;">{emailAddress}
+• Website: ghk.com.np
+© {new Date().getFullYear()} {brandName}. All rights reserved.
+Handcrafted with Pride in Nepal
+
+
+Your Craft Bag
+Close ✕
+
+
+
+
+Estimated Total
+NPR 0
+Sends your selected items directly to our WhatsApp order desk for instant confirmation & payment.
+Complete Order via WhatsApp
+
+
+
+<a
+href={https://wa.me{whatsappNumber}?text=Namaste%20GHK%20Gharelu%20Hastakala%20Udyog!%20I%20am%20visiting%20ghk.com.np%20and%20have%20a%20question.}
+target="_blank"
+rel="noopener"
+class="wa-float"
+WhatsApp Us
+<script is:inline define:vars={{ whatsappNumber }}>
+const products = [
+{
+id: "tiki-jhya-1",
+name: "Traditional Carved Tiki Jhya Frame (12" x 14")",
+category: "Wooden Crafts",
+price: 4500,
+badge: "Best Seller",
+desc: "Hand-carved Newari lattice wooden window wall piece in seasoned Nepali wood."
+},
+{
+id: "goddess-small-1",
+name: "Hand-Carved Goddess Tara Sculpture (8 Inch)",
+category: "Goddess Sculptures",
+price: 6800,
+badge: "Sacred Art",
+desc: "Fine chisel-carved tabletop statue with traditional Nepali iconographic detail."
+},
+{
+id: "goddess-large-1",
+name: "Temple-Grade Goddess Durga / Laxmi Statue (24 Inch)",
+category: "Goddess Sculptures",
+price: 28500,
+badge: "Custom Sizes",
+desc: "Large centerpiece wood sculpture crafted by master artisans for home or shrine."
+},
+{
+id: "lokta-journal-1",
+name: "Handmade Nepali Lokta Paper Journal Set",
+category: "Lokta Paper",
+price: 850,
+badge: "Eco-Friendly",
+desc: "Tree-free Himalayan Lokta paper notebook with hand-stitched binding."
+},
+{
+id: "lokta-lamp-1",
+name: "Lokta Paper & Bamboo Lantern Lampshade",
+category: "Lokta Paper",
+price: 1650,
+badge: "Warm Decor",
+desc: "Natural textured Lokta paper shade casting a warm ambient glow."
+},
+{
+id: "award-plaque-1",
+name: "Carved Wooden Token of Love / Ceremony Award",
+category: "Awards & Gifts",
+price: 1950,
+badge: "Custom Engraving",
+desc: "Traditional Nepali motif wooden plaque with custom text/logo plate."
+},
+{
+id: "medals-set-1",
+name: "Custom Ceremony Medals & Ribbons (Pack of 10)",
+category: "Awards & Gifts",
+price: 3200,
+badge: "Event Ready",
+desc: "Custom-stamped metallic or wooden medals for schools, sports & ceremonies."
+},
+{
+id: "keyring-pack-1",
+name: "Handcrafted Nepali Wooden Keyrings (Set of 5)",
+category: "Keyrings & Souvenirs",
+price: 750,
+badge: "Gift Favorite",
+desc: "Assorted Nepali temple, khukuri, and mandala carved wooden keyrings."
+}
+];
+let cart = [];
+let currentFilter = "All";
+const grid = document.getElementById("product-grid");
+const cartDrawer = document.getElementById("cart-drawer");
+const cartItemsEl = document.getElementById("cart-items");
+const cartCountEl = document.getElementById("cart-count");
+const cartTotalEl = document.getElementById("cart-total");
+function renderProducts() {
+const filtered = currentFilter === "All"
+? products
+: products.filter(p => p.category === currentFilter);
+grid.innerHTML = filtered.map(product => `
+
+
+${product.badge}
+
+
+
+${product.category}
+
+
+${product.category}
+${product.name}
+${product.desc}
+NPR ${product.price.toLocaleString()}
+
++ Add to Bag
+Buy Now
+
+
+
+`).join("");
+}
+function filterCategory(category) {
+currentFilter = category;
+document.querySelectorAll(".filter-btn").forEach(btn => {
+btn.classList.toggle("active", btn.dataset.filter === category);
+});
+renderProducts();
+document.getElementById("catalogue").scrollIntoView({ behavior: "smooth" });
+}
+function addToCart(id) {
+const item = products.find(p => p.id === id);
+const existing = cart.find(c => c.id === id);
+if (existing) {
+existing.qty += 1;
+} else {
+cart.push({ ...item, qty: 1 });
+}
+updateCartUI();
+cartDrawer.classList.add("open");
+}
+function changeQty(id, delta) {
+const idx = cart.findIndex(c => c.id === id);
+if (idx === -1) return;
+cart[idx].qty += delta;
+if (cart[idx].qty <= 0) cart.splice(idx, 1);
+updateCartUI();
+}
+function updateCartUI() {
+const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+cartCountEl.textContent = totalItems;
+cartTotalEl.textContent = NPR ${totalPrice.toLocaleString()};
+if (cart.length === 0) {
+cartItemsEl.innerHTML = <p style="font-size:14px; color:var(--text-muted); text-align:center; padding:40px 0;">Your craft bag is empty. Add items from the gallery to order.</p>;
+return;
+}
+cartItemsEl.innerHTML = cart.map(item => <div class="cart-row"> <div style="padding-right:10px;"> <strong style="font-size:13px; display:block;">${item.name}</strong> <span style="font-size:12px; color:var(--amber); font-weight:700;">NPR ${(item.price * item.qty).toLocaleString()}</span> </div> <div class="qty-controls"> <button type="button" class="qty-btn" onclick="changeQty('${item.id}', -1)">-</button> <span style="font-size:13px; font-weight:700;">${item.qty}</span> <button type="button" class="qty-btn" onclick="changeQty('${item.id}', 1)">+</button> </div> </div>).join("");
+}
+function instantBuy(id) {
+const p = products.find(item => item.id === id);
+const message = Namaste GHK Gharelu Hastakala Udyog! I want to buy:\n\n• ${p.name} (Qty: 1) - NPR ${p.price.toLocaleString()}\n\nPlease confirm availability and delivery/payment details.;
+window.open(https://wa.me{whatsappNumber}?text=${encodeURIComponent(message)}, "_blank");
+}
+document.getElementById("checkout-whatsapp-btn").addEventListener("click", () => {
+if (cart.length === 0) return;
+const lines = cart.map(c => • ${c.name} x${c.qty} = NPR ${(c.price * c.qty).toLocaleString()}).join("\n");
+const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+const message = Namaste GHK Gharelu Hastakala Udyog! I would like to place an order from ghk.com.np:\n\n${lines}\n\nTotal: NPR ${total.toLocaleString()}\n\nPlease confirm payment and delivery details.;
+window.open(https://wa.me{whatsappNumber}?text=${encodeURIComponent(message)}, "_blank");
+});
+document.getElementById("custom-craft-form").addEventListener("submit", (e) => {
+e.preventDefault();
+const name = document.getElementById("cust-name").value;
+const cat = document.getElementById("cust-category").value;
+const qty = document.getElementById("cust-qty").value;
+const notes = document.getElementById("cust-notes").value;
+const message = Namaste GHK Gharelu Hastakala Udyog! Custom Craft Inquiry:\n\n• Name/Org: ${name}\n• Category: ${cat}\n• Size/Qty: ${qty}\n• Details: ${notes};
+window.open(https://wa.me{whatsappNumber}?text=${encodeURIComponent(message)}, "_blank");
+});
+document.getElementById("open-cart-btn").addEventListener("click", () => cartDrawer.classList.add("open"));
+document.getElementById("close-cart-btn").addEventListener("click", () => cartDrawer.classList.remove("open"));
+cartDrawer.addEventListener("click", (e) => {
+if (e.target === cartDrawer) cartDrawer.classList.remove("open");
+});
+renderProducts();
+updateCartUI();
