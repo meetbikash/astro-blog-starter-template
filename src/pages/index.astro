@@ -1,5 +1,4 @@
 ---
-// GHK Gharelu Hastakala Udyog - Official Storefront
 const brandName = "GHK Gharelu Hastakala Udyog";
 const tagline = "Handicrafts of Nepal";
 const whatsappNumber = "9779800000000"; // <-- REPLACE WITH YOUR ACTUAL WHATSAPP NUMBER (e.g., 9779841234567)
@@ -8,167 +7,366 @@ const locationText = "Kathmandu Valley, Nepal";
 ---
 
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{brandName} | {tagline}</title>
   <meta name="description" content="Authentic Nepali wooden crafts, Tiki Jhya windows, Goddess sculptures, Lokta paper goods, keyrings, awards, medals, and custom on-demand handicrafts made in Nepal." />
-  <script src="https://tailwindcss.com"></script>
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-card: #FFFFFF;
+      --wood-dark: #2B1D14;
+      --wood-mid: #4A3222;
+      --wood-light: #6B442A;
+      --amber: #B45309;
+      --amber-bright: #D97706;
+      --text-main: #2B2118;
+      --text-muted: #5C4938;
+      --green-wa: #1E6B43;
+      --border-soft: rgba(43, 29, 20, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #FAF7F2;
-      color: #2B2118;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
     }
-    h1, h2, h3, .font-serif-display {
-      font-family: 'Cormorant Garamond', serif;
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.15;
     }
-    .wood-gradient {
-      background: linear-gradient(135deg, #2B1D14 0%, #4A3222 55%, #6B442A 100%);
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
-  </style>
-</head>
-<body class="antialiased selection:bg-amber-800 selection:text-white">
 
-  <!-- TOP ANNOUNCEMENT BAR -->
-  <div class="bg-[#2B1D14] text-amber-100/90 text-xs py-2 px-4 text-center tracking-wide">
-    Handcrafted in Nepal · Custom On-Demand Wood Carving & Bulk Corporate/Award Orders Available · Worldwide & Local Delivery
-  </div>
+    /* Top Bar */
+    .top-bar {
+      background: var(--wood-dark);
+      color: #FDE68A;
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 16px;
+      letter-spacing: 0.03em;
+    }
 
-  <!-- NAVIGATION HEADER -->
-  <header class="sticky top-0 z-40 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-amber-900/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-11 h-11 rounded-full wood-gradient flex items-center justify-center text-amber-200 font-serif-display font-bold text-xl shadow-sm group-hover:scale-105 transition">
-          GHK
-        </div>
-        <div>
-          <span class="block font-serif-display font-bold text-xl sm:text-2xl leading-none text-[#2B1D14]">
-            GHK Gharelu Hastakala Udyog
-          </span>
-          <span class="block text-xs uppercase tracking-[0.2em] text-amber-800 font-semibold mt-0.5">
-            Handicrafts of Nepal
-          </span>
-        </div>
-      </a>
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--wood-dark), var(--wood-light));
+      color: #FDE68A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--wood-dark);
+      display: block;
+    }
+    .brand-sub {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--amber);
+      font-weight: 700;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--wood-mid);
+    }
+    .nav-links a:hover { color: var(--amber); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-bag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFF;
+      border: 1px solid var(--border-soft);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--wood-dark);
+    }
+    .bag-badge {
+      background: var(--amber);
+      color: #FFF;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .btn-wa-nav {
+      background: var(--green-wa);
+      color: #FFF;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
 
-      <!-- Desktop Menu -->
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#4A3828]">
-        <a href="#categories" class="hover:text-amber-800 transition">Categories</a>
-        <a href="#catalogue" class="hover:text-amber-800 transition">Catalogue & Prices</a>
-        <a href="#custom-order" class="hover:text-amber-800 transition">Custom Orders</a>
-        <a href="#heritage" class="hover:text-amber-800 transition">Our Craft</a>
-        <a href="#faq" class="hover:text-amber-800 transition">FAQ</a>
-      </nav>
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--wood-dark) 0%, var(--wood-mid) 55%, var(--wood-light) 100%);
+      color: #FAF7F2;
+      padding: 72px 0;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .pill-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      color: #FDE68A;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: 48px;
+      color: #FFFFFF;
+      margin-bottom: 18px;
+    }
+    .hero p {
+      color: rgba(254, 243, 199, 0.88);
+      font-size: 16px;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    .btn-primary {
+      background: var(--amber-bright);
+      color: #FFF;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      border: none;
+    }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #FFF;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .stat-num {
+      font-size: 28px;
+      font-weight: 700;
+      color: #FCD34D;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: rgba(254, 243, 199, 0.78);
+    }
+    .hero-card {
+      background: var(--bg-cream);
+      color: var(--text-main);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+    .hero-art {
+      height: 210px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #78350F, #451A03);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #FDE68A;
+      margin-bottom: 18px;
+      text-align: center;
+      padding: 16px;
+    }
+    .hero-card h3 { font-size: 24px; margin-bottom: 8px; }
+    .hero-card p { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; }
 
-      <!-- Cart & WhatsApp Actions -->
-      <div class="flex items-center gap-3">
-        <button id="open-cart-btn" class="relative inline-flex items-center gap-2 bg-white border border-amber-900/20 hover:border-amber-800 text-[#2B1D14] px-4 py-2.5 rounded-full text-sm font-semibold shadow-sm transition">
-          <svg xmlns="http://w3.org" class="w-4 h-4 text-amber-800" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-          </svg>
-          <span>Bag</span>
-          <span id="cart-count" class="bg-amber-800 text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
-        </button>
+    /* Sections */
+    section { padding: 68px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 42px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--amber);
+      display: block;
+      margin-bottom: 8px;
+    }
+    .section-head h2 {
+      font-size: 38px;
+      color: var(--wood-dark);
+      margin-bottom: 10px;
+    }
+    .section-head p { color: var(--text-muted); font-size: 15px; }
 
-        <a href={`https://wa.me{whatsappNumber}?text=Namaste%20GHK%20Gharelu%20Hastakala%20Udyog!%20I%20would%20like%20to%20inquire%20about%20your%20handicrafts.`} target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 bg-[#1E6B43] hover:bg-[#175535] text-white px-4 py-2.5 rounded-full text-sm font-semibold shadow-sm transition">
-          <span>WhatsApp</span>
-        </a>
-      </div>
-    </div>
-  </header>
+    /* Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+    }
+    .cat-card {
+      background: #FFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 22px;
+      text-align: left;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .cat-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--amber);
+    }
+    .cat-num {
+      display: inline-flex;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #FEF3C7;
+      color: var(--wood-dark);
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .cat-card h3 { font-size: 21px; margin-bottom: 6px; color: var(--wood-dark); }
+    .cat-card p { font-size: 13px; color: var(--text-muted); }
 
-  <!-- HERO SECTION -->
-  <section class="relative overflow-hidden wood-gradient text-[#FAF7F2]">
-    <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#F59E0B_1px,transparent_1px)] [background-size:24px_24px]"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-200 text-xs font-semibold uppercase tracking-widest">
-          <span>Authentic Nepali Heritage</span>
-          <span>•</span>
-          <span>Made in Nepal</span>
-        </div>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white">
-          Timeless Nepali Woodcraft, Sacred Sculptures &amp; Artisan Gifts
-        </h1>
-        <p class="text-base sm:text-lg text-amber-100/85 max-w-2xl leading-relaxed">
-          From intricately carved Newari <strong>Tiki Jhya</strong> windows and small-to-large <strong>Goddess sculptures</strong> to eco-friendly <strong>Nepali Lokta paper</strong>, wooden keyrings, custom awards, and bespoke crafts built to your exact design.
-        </p>
-        <div class="flex flex-wrap items-center gap-4 pt-2">
-          <a href="#catalogue" class="bg-amber-600 hover:bg-amber-500 text-white px-7 py-3.5 rounded-full font-semibold text-sm shadow-lg transition">
-            Browse &amp; Buy Products
-          </a>
-          <a href="#custom-order" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-7 py-3.5 rounded-full font-semibold text-sm transition">
-            Request Custom Craft
-          </a>
-        </div>
-
-        <!-- Trust Highlights -->
-        <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/15 max-w-lg">
-          <div>
-            <p class="font-serif-display text-3xl font-bold text-amber-300">100%</p>
-            <p class="text-xs text-amber-100/75 mt-1">Hand-Carved &amp; Artisan Made</p>
-          </div>
-          <div>
-            <p class="font-serif-display text-3xl font-bold text-amber-300">Custom</p>
-            <p class="text-xs text-amber-100/75 mt-1">Made-to-Order Sizes &amp; Designs</p>
-          </div>
-          <div>
-            <p class="font-serif-display text-3xl font-bold text-amber-300">Bulk &amp; Retail</p>
-            <p class="text-xs text-amber-100/75 mt-1">Awards, Gifts &amp; Export Ready</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Featured Showcase Card -->
-      <div class="lg:col-span-5">
-        <div class="bg-[#FAF7F2] text-[#2B2118] rounded-3xl p-6 sm:p-8 shadow-2xl border border-amber-900/15">
-          <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-amber-950/10 mb-5 relative">
-            <img
-              src="https://unsplash.com"
-              alt="Hand-carved Nepali Wooden Craftsmanship"
-              class="w-full h-full object-cover"
-            />
-            <span class="absolute top-3 left-3 bg-[#2B1D14]/90 text-amber-200 text-xs font-semibold px-3 py-1 rounded-full">
-              Signature Craftsmanship
-            </span>
-          </div>
-          <h3 class="text-2xl font-bold text-[#2B1D14]">Traditional Tiki Jhya &amp; Sacred Art</h3>
-          <p class="text-sm text-[#5C4938] mt-2 leading-relaxed">
-            Every piece is seasoned, hand-chiseled, and finished by master Nepali woodcarvers and paper artisans. Order ready pieces online or commission custom dimensions.
-          </p>
-          <div class="mt-5 pt-4 border-t border-amber-900/10 flex items-center justify-between">
-            <span class="text-xs font-semibold uppercase tracking-wider text-amber-800">Direct Workshop Pricing</span>
-            <a href="#catalogue" class="text-sm font-bold text-[#2B1D14] hover:text-amber-800 underline underline-offset-4">
-              Explore Gallery &rarr;
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRODUCT CATEGORIES OVERVIEW -->
-  <section id="categories" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-2xl mx-auto mb-12">
-      <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-800">Our Specialties</span>
-      <h2 class="text-3xl sm:text-4xl font-bold text-[#2B1D14] mt-2">Explore Our Craft Categories</h2>
-      <p class="text-sm sm:text-base text-[#5C4938] mt-3">
-        Click any category below to filter our catalogue and order directly online or via WhatsApp.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
-      <button onclick="filterCategory('Wooden Crafts')" class="category-card text-left bg-white p-6 rounded-2xl border border-amber-900/10 hover:border-amber-700 hover:shadow-md transition group">
-        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center font-serif-display text-2xl font-bold mb-4 group-hover:bg-amber-800 group-hover:text-white transition">
-          01
-        </div>
-        <h3 class="text-xl font-bold text-[#2B1D14]">Tiki Jhya &amp; Woodcraft</h3>
-        <p class="text-xs text-[#5C4938] mt-2 leading-relaxed">Carved Newari windows, wall frames, boxes &amp; architectural decor.</p>
-      </button>
-
+    /* Catalogue & Filter */
+    .catalogue-bg { background: #FFF; border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-cream);
+      color: var(--wood-dark);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .filter-btn.active {
+      background: var(--wood-dark);
+      color: #FFF;
+      border-color: var(--wood-dark);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .product-thumb {
+      height: 185px;
+      background: linear-gradient(135deg, #EFE6D8, #DFD1BC);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 16px;
+      text-align: center;
+      color: var(--wood-mid);
+    }
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--wood-dark);
+      color: #FDE68A;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .product-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+    .product-cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber); font-weight: 700; }
+    .product-title { font-size: 21px; color: var(--wood-dark); margin: 4px 0 8px; }
