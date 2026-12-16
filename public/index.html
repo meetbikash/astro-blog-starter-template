@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GHK Gharelu Hastakala Udyog | Handicrafts of Nepal</title>
+  <meta name="description" content="Authentic Nepali wooden crafts, Tiki Jhya windows, Goddess sculptures, Lokta paper goods, keyrings, awards, medals, and custom on-demand handicrafts made in Nepal." />
+  <style>
+    :root { --cream: #FAF7F2; --dark: #2B1D14; --mid: #4A3222; --light: #6B442A; --amber: #B45309; --gold: #D97706; --text: #2B2118; --muted: #5C4938; --wa: #1E6B43; --line: rgba(43,29,20,0.14); }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+    h1, h2, h3 { font-family: Georgia, serif; line-height: 1.18; }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .topbar { background: var(--dark); color: #FDE68A; font-size: 12px; text-align: center; padding: 8px 16px; }
+    header { position: sticky; top: 0; z-index: 40; background: rgba(250,247,242,0.97); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 14px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .badge { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--dark), var(--light)); color: #FDE68A; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; flex-shrink: 0; }
+    .b-title { font-size: 19px; font-weight: 700; color: var(--dark); display: block; }
+    .b-sub { font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--amber); font-weight: 700; display: block; }
+    .links { display: flex; gap: 20px; font-size: 14px; font-weight: 600; color: var(--mid); }
+    .links a:hover { color: var(--amber); }
+    .actions { display: flex; align-items: center; gap: 10px; }
+    .btn-bag { display: inline-flex; align-items: center; gap: 8px; background: #FFF; border: 1px solid var(--line); padding: 8px 15px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .count { background: var(--amber); color: #FFF; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; }
+    .btn-wa { background: var(--wa); color: #FFF; padding: 9px 16px; border-radius: 999px; font-size: 14px; font-weight: 600; display: inline-block; }
+    .hero { background: linear-gradient(135deg, var(--dark) 0%, var(--mid) 55%, var(--light) 100%); color: #FAF7F2; padding: 64px 0; }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
+    .tag { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(245,158,11,0.2); border: 1px solid rgba(251,191,36,0.35); color: #FDE68A; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 14px; }
+    .hero h1 { font-size: 42px; color: #FFF; margin-bottom: 16px; }
+    .hero p { color: rgba(254,243,199,0.92); font-size: 16px; margin-bottom: 24px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+    .btn-gold { background: var(--gold); color: #FFF; padding: 13px 24px; border-radius: 999px; font-weight: 600; font-size: 14px; border: none; display: inline-block; }
+    .btn-ghost { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.3); color: #FFF; padding: 13px 24px; border-radius: 999px; font-weight: 600; font-size: 14px; display: inline-block; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15); }
+    .s-num { font-size: 24px; font-weight: 700; color: #FCD34D; }
+    .s-lbl { font-size: 12px; color: rgba(254,243,199,0.82); }
+    .h-card { background: var(--cream); color: var(--text); border-radius: 20px; padding: 22px; box-shadow: 0 18px 36px rgba(0,0,0,0.25); }
+    .h-art { height: 185px; border-radius: 14px; background: linear-gradient(135deg, #78350F, #451A03); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FDE68A; margin-bottom: 14px; text-align: center; padding: 16px; }
+    .h-card h3 { font-size: 22px; margin-bottom: 8px; }
+    .h-card p { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
+    section { padding: 60px 0; }
+    .sec-head { text-align: center; max-width: 620px; margin: 0 auto 36px; }
+    .eyebrow { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.16em; color: var(--amber); display: block; margin-bottom: 8px; }
+    .sec-head h2 { font-size: 34px; color: var(--dark); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+    .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 16px; }
+    .cat-card { background: #FFF; border: 1px solid var(--line); border-radius: 16px; padding: 20px; text-align: left; }
+    .cat-card:hover { border-color: var(--amber); }
+    .cat-num { display: inline-flex; width: 36px; height: 36px; border-radius: 10px; background: #FEF3C7; color: var(--dark); align-items: center; justify-content: center; font-weight: 700; margin-bottom: 10px; }
+    .cat-card h3 { font-size: 19px; margin-bottom: 6px; color: var(--dark); }
+    .cat-card p { font-size: 13px; color: var(--muted); }
+    .cat-bg { background: #FFF; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 30px; }
+    .f-btn { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--cream); color: var(--dark); font-size: 13px; font-weight: 600; }
+    .f-btn.active { background: var(--dark); color: #FFF; border-color: var(--dark); }
+    .p-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 20px; }
+    .p-card { background: var(--cream); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .p-thumb { height: 155px; background: linear-gradient(135deg, #EFE6D8, #DFD1BC); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; padding: 14px; text-align: center; color: var(--mid); }
+    .p-badge { position: absolute; top: 10px; left: 10px; background: var(--dark); color: #FDE68A; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+    .p-body { padding: 18px; flex-grow: 1; display: flex; flex-direction: column; }
+    .p-cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber); font-weight: 700; }
+    .p-title { font-size: 19px; color: var(--dark); margin: 4px 0 8px; }
+    .p-desc { font-size: 13px; color: var(--muted); margin-bottom: 12px; flex-grow: 1; }
+    .p-price { font-size: 18px; font-weight: 700; color: var(--dark); margin-bottom: 12px; }
+    .p-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .btn-add { background: #FFF; border: 1px solid var(--dark); color: var(--dark); padding: 9px 10px; border-radius: 10px; font-size: 13px; font-weight: 600; }
+    .btn-buy { background: var(--wa); border: none; color: #FFF; padding: 9px 10px; border-radius: 10px; font-size: 13px; font-weight: 600; }
+    .c-box { background: linear-gradient(135deg, var(--dark), var(--mid)); color: #FFF; border-radius: 22px; padding: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .c-box h2 { font-size: 32px; color: #FFF; margin-bottom: 12px; }
+    .c-box p { color: rgba(254,243,199,0.9); font-size: 15px; margin-bottom: 14px; }
+    .c-list { list-style: none; display: grid; gap: 8px; font-size: 14px; color: #FDE68A; }
+    .c-form { background: var(--cream); color: var(--text); padding: 22px; border-radius: 16px; display: grid; gap: 12px; }
+    .fg label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: var(--dark); }
+    .fg input, .fg select, .fg textarea { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: #FFF; font-family: inherit; font-size: 14px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    .i-card { background: #FFF; border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+    .faq { background: #FFF; border: 1px solid var(--line); border-radius: 14px; padding: 15px 18px; margin-bottom: 10px; }
+    .faq summary { font-weight: 700; cursor: pointer; color: var(--dark); }
+    .faq p { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    footer { background: var(--dark); color: rgba(254,243,199,0.85); padding: 44px 0 24px; font-size: 14px; }
+    .f-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.14); }
+    .f-title { color: #FFF; font-size: 20px; margin-bottom: 10px; }
+    .f-links { list-style: none; display: grid; gap: 8px; }
+    .f-bot { padding-top: 16px; display: flex; justify-content: space-between; font-size: 12px; }
+    .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.55); z-index: 60; display: none; justify-content: flex-end; }
+    .overlay.open { display: flex; }
+    .panel { width: 100%; max-width: 380px; background: var(--cream); height: 100%; display: flex; flex-direction: column; padding: 20px; }
+    .d-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+    .d-items { flex-grow: 1; overflow-y: auto; padding: 12px 0; }
+.c-row { display: flex; justify-content: space-between; align-items: center; background: #FFF; padding: 12px; border-radius: 12px; margin-bottom: 10px; border: 1px solid var(--line); }
+.q-ctrl { display: flex; align-items: center; gap: 8px; }
+.q-btn { width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--line); background: var(--cream); font-weight: 700; }
+.d-foot { border-top: 1px solid var(--line); padding-top: 12px; }
+.wa-float { position: fixed; bottom: 20px; right: 20px; z-index: 50; background: var(--wa); color: #FFF; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 14px; box-shadow: 0 10px 25px rgba(0,0,0,0.25); }
+@media (max-width: 860px) { .links { display: none; } .hero-grid, .c-box, .two-col, .f-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 32px; } .c-box { padding: 22px; } }
+
+
+
+Handcrafted in Nepal · Custom On-Demand Wood Carving & Bulk Award Ceremony Orders · Local & Worldwide Delivery
+GHK
+GHK Gharelu Hastakala UdyogHandicrafts of Nepal
+
+
+Categories
+Catalogue & Prices
+Custom Orders
+Our Craft
+FAQ
+
+
+Bag 0
+WhatsApp
+
+
+Authentic Nepali Heritage · Made in Nepal
+Timeless Nepali Woodcraft, Sacred Sculptures & Artisan Gifts
+From intricately carved Newari Tiki Jhya windows and small-to-large Goddess sculptures to eco-friendly Nepali Lokta paper, wooden keyrings, ceremony medals, and custom crafts built to your exact design.
+Browse & Buy Products
+Request Custom Craft
+
+
+100%Hand-Carved & Artisan Made
+CustomMade-to-Order Sizes & Designs
+Bulk & RetailAwards, Gifts & Export Ready
+
+
+
+
+Newari Woodwork
+Tiki Jhya & Sacred Art
+Seasoned Nepali Wood & Master Carving
+
+Direct Workshop Craftsmanship
+Order ready-made handicrafts online or commission bespoke sizes for homes, temples, corporate gifts, and award ceremonies.
+Explore Product Gallery →
+
+Our Specialties
+Explore Our Craft Categories
+Select a category below to filter our catalogue and place an instant order.
+01Tiki Jhya & WoodcraftCarved Newari windows, wall frames, keepsake boxes & decor.
+02Goddess SculpturesSmall tabletop to large temple-grade statues of Nepali deities.
+03Nepali Lokta PaperHandmade Himalayan journals, notebooks, lampshades & wrap.
+04Awards, Medals & GiftsCustom wooden trophies, tokens of love, medals & souvenirs.
+05Keyrings & MiniaturesHand-carved wooden keyrings, khukuri miniatures & giveaways.
+
+Instant Storefront
+Product Gallery & Prices
+Add items to your bag or click Buy Now for instant WhatsApp checkout.
+All Products
+Wooden Crafts
+Goddess Sculptures
+Lokta Paper
+Awards & Medals
+Keyrings
+
+
+Bespoke Workshop
+Need a Custom Size, Deity Carving, or Event Award Order?
+We build custom products on demand based on your exact dimensions, wood choice (Sal, Sisau, Agrath), logo engraving, or ceremony schedule.
+• ✓ Custom Tiki Jhya windows & carved doors for homes and hotels
+• ✓ Small tabletop to large temple Goddess & deity sculptures
+• ✓ Personalized ceremony medals, wooden tokens of love & keyrings
+• ✓ Custom branded Nepali Lokta paper packaging & certificates
+Request a Custom Quote
+Your Name / Organization
+Craft CategoryCustom Tiki Jhya / WoodcraftGoddess / Deity SculptureAward Ceremony Medals / TrophiesNepali Lokta Paper ProductsBulk Custom Keyrings / Gifts
+Estimated Quantity / Dimensions
+Design Details & Deadline
+Send Custom Quote Request on WhatsApp
+
+
+About GHK Gharelu Hastakala Udyog
+Preserving Nepali Craftsmanship, Supporting Local Artisans
+GHK Gharelu Hastakala Udyog is dedicated to keeping Nepal's artistic heritage alive. Every Tiki Jhya lattice, sacred Goddess sculpture, and sheet of Himalayan Lokta paper is crafted using traditional skills passed down through generations.
+Whether decorating a home, honoring achievers at an award ceremony, or gifting authentic Nepali souvenirs, ordering directly from our workshop guarantees genuine quality.
+Common Questions
+Frequently Asked Questions
+Can I order custom sizes for Tiki Jhya or Goddess sculptures?Yes. Share your required dimensions, wood preference, or reference photo via our Custom Order form or WhatsApp for a fast quote.
+Do you supply bulk medals, awards, and keyrings for events?Yes! We create custom wooden trophies, engraved tokens of love, ceremony medals, and bulk keyrings for schools, corporate events, and NGOs.
+How do delivery and payment work?Clicking Buy Now or checking out your bag opens your order directly in WhatsApp so we can confirm delivery (Kathmandu Valley, across Nepal, or worldwide) and eSewa, Khalti, bank transfer, or cash-on-delivery payment.
+
+GHK Gharelu Hastakala UdyogHandicrafts of Nepal — Authentic Nepali wooden carvings, Tiki Jhya windows, sacred sculptures, Lokta paper crafts, ceremony awards, and custom gifts handcrafted in Nepal.
+Quick LinksProduct CatalogueCustom Craft RequestAbout Our WorkshopShipping & Orders FAQ
+Contact & OrdersLocation: Kathmandu Valley, NepalEmail: info@ghk.com.npWebsite: ghk.com.np
+
+© 2026 GHK Gharelu Hastakala Udyog. All rights reserved.Handcrafted with Pride in Nepal
+Your Craft BagClose ✕
+
+
+Estimated TotalNPR 0
+Sends your selected items directly to our WhatsApp order desk for instant confirmation & payment.
+Complete Order via WhatsApp
+
+
+WhatsApp Us
+const WHATSAPP_NUMBER = "9779800000000";
+const products = [
+{ id: "tiki-jhya-1", name: 'Traditional Carved Tiki Jhya Frame (12" x 14")', category: "Wooden Crafts", price: 4500, badge: "Best Seller", desc: "Hand-carved Newari lattice wooden window wall piece in seasoned Nepali wood." },
+{ id: "goddess-small-1", name: "Hand-Carved Goddess Tara Sculpture (8 Inch)", category: "Goddess Sculptures", price: 6800, badge: "Sacred Art", desc: "Fine chisel-carved tabletop statue with traditional Nepali iconographic detail." },
+{ id: "goddess-large-1", name: "Temple-Grade Goddess Durga / Laxmi Statue (24 Inch)", category: "Goddess Sculptures", price: 28500, badge: "Custom Sizes", desc: "Large centerpiece wood sculpture crafted by master artisans for home or shrine." },
+{ id: "lokta-journal-1", name: "Handmade Nepali Lokta Paper Journal Set", category: "Lokta Paper", price: 850, badge: "Eco-Friendly", desc: "Tree-free Himalayan Lokta paper notebook with hand-stitched binding." },
+{ id: "lokta-lamp-1", name: "Lokta Paper & Bamboo Lantern Lampshade", category: "Lokta Paper", price: 1650, badge: "Warm Decor", desc: "Natural textured Lokta paper shade casting a warm ambient glow." },
+{ id: "award-plaque-1", name: "Carved Wooden Token of Love / Ceremony Award", category: "Awards & Gifts", price: 1950, badge: "Custom Engraving", desc: "Traditional Nepali motif wooden plaque with custom text/logo plate." },
+{ id: "medals-set-1", name: "Custom Ceremony Medals & Ribbons (Pack of 10)", category: "Awards & Gifts", price: 3200, badge: "Event Ready", desc: "Custom-stamped metallic or wooden medals for schools, sports & ceremonies." },
+{ id: "keyring-pack-1", name: "Handcrafted Nepali Wooden Keyrings (Set of 5)", category: "Keyrings & Souvenirs", price: 750, badge: "Gift Favorite", desc: "Assorted Nepali temple, khukuri, and mandala carved wooden keyrings." }
+];
+const waBase = "wa.me" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent("Namaste GHK Gharelu Hastakala Udyog! I am visiting ghk.com.np and would like to inquire.");
+document.getElementById("top-wa-link").href = waBase;
+document.getElementById("float-wa-link").href = waBase;
+let cart = [];
+let currentFilter = "All";
+const grid = document.getElementById("product-grid");
+const cartDrawer = document.getElementById("cart-drawer");
+const cartItemsEl = document.getElementById("cart-items");
+const cartCountEl = document.getElementById("cart-count");
+const cartTotalEl = document.getElementById("cart-total");
+function renderProducts() {
+const filtered = currentFilter === "All" ? products : products.filter(p => p.category === currentFilter);
+grid.innerHTML = filtered.map(p => '' + p.badge + '' + p.category + '' + p.category + '' + p.name + '' + p.desc + 'NPR ' + p.price.toLocaleString() + '+ Add to BagBuy Now').join("");
+}
+function filterCategory(cat) {
+currentFilter = cat;
+document.querySelectorAll(".f-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.filter === cat));
+renderProducts();
+document.getElementById("catalogue").scrollIntoView({ behavior: "smooth" });
+}
+function addToCart(id) {
+const item = products.find(p => p.id === id);
+const existing = cart.find(c => c.id === id);
+if (existing) { existing.qty += 1; } else { cart.push({ ...item, qty: 1 }); }
+updateCartUI();
+cartDrawer.classList.add("open");
+}
+function changeQty(id, delta) {
+const idx = cart.findIndex(c => c.id === id);
+if (idx === -1) return;
+cart[idx].qty += delta;
+if (cart[idx].qty <= 0) cart.splice(idx, 1);
+updateCartUI();
+}
+function updateCartUI() {
+const totalItems = cart.reduce((s, i) => s + i.qty, 0);
+const totalPrice = cart.reduce((s, i) => s + i.price * i.qty, 0);
+cartCountEl.textContent = totalItems;
+cartTotalEl.textContent = "NPR " + totalPrice.toLocaleString();
+if (cart.length === 0) {
+cartItemsEl.innerHTML = 'Your craft bag is empty. Add items from the gallery to order.';
+return;
+}
+cartItemsEl.innerHTML = cart.map(item => '' + item.name + 'NPR ' + (item.price * item.qty).toLocaleString() + '-' + item.qty + '+').join("");
+}
+function instantBuy(id) {
+const p = products.find(item => item.id === id);
+const msg = "Namaste GHK Gharelu Hastakala Udyog! I want to buy:\n\n• " + p.name + " (Qty: 1) - NPR " + p.price.toLocaleString() + "\n\nPlease confirm availability and delivery/payment details.";
+window.open("wa.me" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+}
+document.getElementById("checkout-whatsapp-btn").addEventListener("click", () => {
+if (cart.length === 0) return;
+const lines = cart.map(c => "• " + c.name + " x" + c.qty + " = NPR " + (c.price * c.qty).toLocaleString()).join("\n");
+const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+const msg = "Namaste GHK Gharelu Hastakala Udyog! I would like to place an order from ghk.com.np:\n\n" + lines + "\n\nTotal: NPR " + total.toLocaleString() + "\n\nPlease confirm payment and delivery details.";
+window.open("wa.me" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+});
+document.getElementById("custom-craft-form").addEventListener("submit", (e) => {
+e.preventDefault();
+const msg = "Namaste GHK Gharelu Hastakala Udyog! Custom Craft Inquiry:\n\n• Name/Org: " + document.getElementById("cust-name").value + "\n• Category: " + document.getElementById("cust-category").value + "\n• Size/Qty: " + document.getElementById("cust-qty").value + "\n• Details: " + document.getElementById("cust-notes").value;
+window.open("wa.me" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+});
+document.getElementById("open-cart-btn").addEventListener("click", () => cartDrawer.classList.add("open"));
+document.getElementById("close-cart-btn").addEventListener("click", () => cartDrawer.classList.remove("open"));
+cartDrawer.addEventListener("click", (e) => { if (e.target === cartDrawer) cartDrawer.classList.remove("open"); });
+renderProducts();
+updateCartUI();
