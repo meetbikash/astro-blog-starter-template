@@ -142,5 +142,126 @@
         <details class="faq" open><summary>Can I order custom sizes for Tiki Jhya or Goddess sculptures?</summary><p>Yes. Share your required dimensions, wood preference, or reference photo via our Custom Order form or WhatsApp for a fast quote.</p></details>
         <details class="faq"><summary>Do you supply bulk medals, awards, and keyrings for events?</summary><p>Yes! We create custom wooden trophies, engraved tokens of love, ceremony medals, and bulk keyrings for schools, corporate events, and NGOs.</p></details>
         <details class="faq"><summary>How do delivery and payment work?</summary><p>Clicking Buy Now or checking out your bag opens your order directly in WhatsApp so we can confirm delivery (Kathmandu Valley, across Nepal, or worldwide) and eSewa, Khalti, bank transfer, or cash-on-delivery payment.</p></details>
+           <details class="faq"><summary>How do delivery and payment work?</summary><p>Clicking Buy Now or checking out your bag opens your order directly in WhatsApp so we can confirm delivery (Kathmandu Valley, across Nepal, or worldwide) and eSewa, Khalti, bank transfer, or cash-on-delivery payment.</p></details>
       </div>
     </div>
+  </section>
+
+  <footer style="background:#2C1E16; color:#E8DDD5; text-align:center; padding:28px 5%; margin-top:40px; font-size:14px;">
+    <p>&copy; 2026 Gharelu Hastakala Udyog · Kathmandu, Nepal · <a href="contact.html" style="color:#F4C465;">Contact Us</a></p>
+  </footer>
+
+  <script>
+    // 1. Replace with your Nepal WhatsApp number (977 + 10 digits)
+    const WHATSAPP_NUMBER = "97798XXXXXXXX";
+
+    // 2. EDIT YOUR 5 PRODUCTS HERE (name, price, photo filename, and description)
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Traditional Newari Tiki Jhya Window",
+        category: "Wooden Crafts",
+        price: "NPR 14,500",
+        image: "tiki-image.jpg",
+        desc: "Hand-carved seasoned Nepali wood lattice window for homes, temples, and hotels."
+      },
+      {
+        id: 2,
+        name: "Hand-Carved Goddess Tara Sculpture",
+        category: "Goddess Sculptures",
+        price: "NPR 8,500",
+        image: "goddess-sculpture.jpg",
+        desc: "Fine traditional deity carving available in tabletop and temple sizes."
+      },
+      {
+        id: 3,
+        name: "Handmade Nepali Lokta Paper Journal",
+        category: "Lokta Paper",
+        price: "NPR 650",
+        image: "lokta-paper.jpg",
+        desc: "Eco-friendly Himalayan Daphne bark paper notebook with traditional binding."
+      },
+      {
+        id: 4,
+        name: "Custom Engraved Wooden Award & Medal",
+        category: "Awards & Gifts",
+        price: "NPR 450",
+        image: "wooden-award.jpg",
+        desc: "Custom logo and text engraving for school, corporate, and ceremony events."
+      },
+      {
+        id: 5,
+        name: "Carved Nepali Khukuri & Temple Keyring",
+        category: "Keyrings & Souvenirs",
+        price: "NPR 180",
+        image: "wooden-keyring.jpg",
+        desc: "Handcrafted wooden miniature souvenirs and bulk event giveaways."
+      }
+    ];
+
+    // Connect top green WhatsApp button
+    const topWa = document.getElementById("top-wa-link");
+    if (topWa) {
+      topWa.href = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent("Namaste GHK! I would like to inquire about your handicrafts.")}`;
+    }
+
+    // Display products inside <div id="product-grid">
+    function renderProducts(selectedCategory = "All") {
+      const grid = document.getElementById("product-grid");
+      if (!grid) return;
+
+      const list = selectedCategory === "All"
+        ? PRODUCTS
+        : PRODUCTS.filter(p => p.category === selectedCategory);
+
+      grid.innerHTML = list.map(p => {
+        const msg = encodeURIComponent(`Namaste GHK! I want to order:\n*Product:* ${p.name}\n*Price:* ${p.price}`);
+        return `
+          <div class="p-card" style="background:#FFFDF9; border:1px solid #E6DDD3; border-radius:14px; overflow:hidden; display:flex; flex-direction:column;">
+            <img src="${p.image}" alt="${p.name}" style="width:100%; height:220px; object-fit:cover;">
+            <div style="padding:18px; flex:1; display:flex; flex-direction:column;">
+              <span style="font-size:12px; color:#C85A17; font-weight:700;">${p.category}</span>
+              <h3 style="margin:6px 0; font-size:18px; color:#2C1E16;">${p.name}</h3>
+              <p style="font-size:14px; color:#6B5B50; margin-bottom:14px; flex:1;">${p.desc}</p>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:auto;">
+                <strong style="font-size:16px; color:#3B2416;">${p.price}</strong>
+                <a href="https://wa.me{WHATSAPP_NUMBER}?text=${msg}" target="_blank" rel="noopener"
+                   style="background:#236B48; color:#fff; padding:9px 16px; border-radius:999px; text-decoration:none; font-size:13px; font-weight:600;">
+                  Buy on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Filter products when clicking the 5 Category Cards or Filter Buttons
+    function filterCategory(category) {
+      renderProducts(category);
+      document.querySelectorAll(".f-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-filter") === category);
+      });
+      const section = document.getElementById("catalogue");
+      if (section) section.scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Connect Custom Order Form to WhatsApp
+    const customForm = document.getElementById("custom-craft-form");
+    if (customForm) {
+      customForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("cust-name").value.trim();
+        const cat = document.getElementById("cust-category").value;
+        const qty = document.getElementById("cust-qty").value.trim();
+        const notes = document.getElementById("cust-notes").value.trim();
+        const msg = `Namaste GHK! Custom Order:\n*Name:* ${name}\n*Category:* ${cat}\n*Qty/Size:* ${qty}\n*Details:* ${notes}`;
+        window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+      });
+    }
+
+    renderProducts("All");
+  </script>
+</body>
+</html>
+
