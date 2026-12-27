@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Gharelu Hastakala Udyog</title>
+  <style>
+    :root {
+      --bg-cream: #FAF7F2;
+      --wood-dark: #3B2416;
+      --wood-accent: #C85A17;
+      --whatsapp-green: #236B48;
+      --text-main: #2C1E16;
+      --text-muted: #6B5B50;
+      --border-light: #E6DDD3;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Header matching ghk.com.np */
+    header {
+      background: #FFFDF9;
+      border-bottom: 1px solid var(--border-light);
+      padding: 14px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .brand-title { font-weight: 700; font-size: 1.1rem; display: block; }
+    .brand-sub { font-size: 0.7rem; letter-spacing: 1.5px; color: var(--wood-accent); font-weight: 600; }
+
+    nav { display: flex; gap: 22px; flex-wrap: wrap; align-items: center; }
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    nav a:hover, nav a.active { color: var(--wood-accent); }
+
+    .header-actions { display: flex; gap: 10px; align-items: center; }
+    .btn-whatsapp {
+      background: var(--whatsapp-green);
+      color: #fff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Hero Banner */
+    .contact-hero {
+      background: var(--wood-dark);
+      color: #FFFDF9;
+      padding: 50px 5%;
+      text-align: center;
+    }
+    .contact-hero p.tag {
+      color: #E5A978;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .contact-hero h1 { font-size: 2rem; margin-bottom: 10px; }
+    .contact-hero p.desc { max-width: 600px; margin: 0 auto; color: #E8DDD5; }
+
+    /* Main Grid */
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 5%;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 32px;
+    }
+    @media (max-width: 768px) {
+      .container { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: #FFFDF9;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .card h2 { font-size: 1.35rem; margin-bottom: 16px; color: var(--wood-dark); }
+
+    .info-item { margin-bottom: 18px; }
+    .info-item strong { display: block; font-size: 0.9rem; color: var(--wood-accent); }
+    .info-item span, .info-item a { color: var(--text-main); text-decoration: none; font-size: 1rem; }
+
+    /* Form */
+    .form-group { margin-bottom: 16px; }
+    label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 6px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+      font-family: inherit;
+    }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+    button {
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      flex: 1;
+    }
+    .btn-submit-wa { background: var(--whatsapp-green); color: #fff; }
+    .btn-submit-email { background: var(--wood-dark); color: #fff; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <a href="index.html" class="brand">
+      <img src="gharelu logo.jpeg" alt="Gharelu Hastakala Udyog Logo" />
+      <div>
+        <span class="brand-title">Gharelu Hastakala Udyog</span>
+        <span class="brand-sub">HANDICRAFTS OF NEPAL</span>
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#catalogue">Catalogue &amp; Prices</a>
+      <a href="index.html#custom">Custom Orders</a>
+      <a href="index.html#craft">Our Craft</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Replace 97798XXXXXXXX with your actual WhatsApp number -->
+      <a href="https://wa.me" target="_blank" class="btn-whatsapp">WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="contact-hero">
+    <p class="tag">Direct Workshop Inquiries · Kathmandu Valley &amp; Worldwide</p>
+    <h1>Contact Gharelu Hastakala Udyog</h1>
+    <p class="desc">Reach out for custom Tiki Jhya carvings, Goddess sculptures, bulk ceremony medals, or export orders.</p>
+  </section>
+
+  <!-- Contact Details & Form -->
+  <main class="container">
+    <!-- Left Column: Workshop Info -->
+    <div class="card">
+      <h2>Workshop &amp; Direct Contact</h2>
+
+      <div class="info-item">
+        <strong>Workshop Location</strong>
+        <span>Kathmandu Valley, Nepal</span>
+      </div>
+
+      <div class="info-item">
+        <strong>Phone / WhatsApp</strong>
+        <!-- Replace with your real phone number -->
+        <span>+977-98XXXXXXXX</span>
+      </div>
+
+      <div class="info-item">
+        <strong>Email</strong>
+        <!-- Replace with your real email -->
+        <span>info@ghk.com.np</span>
+      </div>
+
+      <div class="info-item">
+        <strong>Workshop Hours</strong>
+        <span>Sunday – Friday: 9:00 AM – 6:00 PM (NPT)</span>
+      </div>
+
+      <div class="info-item">
+        <strong>Accepted Payments</strong>
+        <span>eSewa, Khalti, Bank Transfer, Cash on Delivery (Kathmandu Valley)</span>
+      </div>
+    </div>
+
+    <!-- Right Column: Inquiry Form -->
+    <div class="card">
+      <h2>Send Us a Message</h2>
+      <!-- Optional: Replace action URL with a Formspree endpoint to receive emails -->
+      <form id="contactForm" action="https://formspree.io" method="POST">
+        <div class="form-group">
+          <label for="name">Your Name / Organization</label>
+          <input type="text" id="name" name="name" placeholder="e.g., Ram Bahadur / ABC School" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp or Email</label>
+          <input type="text" id="phone" name="contact" placeholder="e.g., +977-98... or name@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="topic">Inquiry Type</label>
+          <select id="topic" name="topic">
+            <option value="General Inquiry">General Product Inquiry</option>
+            <option value="Custom Tiki Jhya / Woodcraft">Custom Tiki Jhya / Woodcraft</option>
+            <option value="Goddess / Deity Sculpture">Goddess / Deity Sculpture</option>
+            <option value="Bulk Awards / Medals / Keyrings">Bulk Awards, Medals &amp; Keyrings</option>
+            <option value="Nepali Lokta Paper">Nepali Lokta Paper Products</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message / Dimensions / Quantity</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you need..." required></textarea>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn-submit-wa" onclick="sendToWhatsApp()">Send via WhatsApp</button>
+          <button type="submit" class="btn-submit-email">Send via Email</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    function sendToWhatsApp() {
+      const name = document.getElementById('name').value.trim();
+      const contact = document.getElementById('phone').value.trim();
+      const topic = document.getElementById('topic').value;
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !message) {
+        alert('Please enter your name and message first.');
+        return;
+      }
+
+      const text = `Namaste GHK!%0A*Name:* ${encodeURIComponent(name)}%0A*Contact:* ${encodeURIComponent(contact)}%0A*Inquiry:* ${encodeURIComponent(topic)}%0A*Message:* ${encodeURIComponent(message)}`;
+      // Replace 97798XXXXXXXX with your WhatsApp number (with country code, no +)
+      window.open(`https://wa.me{text}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
