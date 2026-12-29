@@ -202,7 +202,7 @@
     // Connect top green WhatsApp button
     const topWa = document.getElementById("top-wa-link");
     if (topWa) {
-     topWa.href = "https://wa.me" + encodeURIComponent("Namaste GHK! I would like to inquire about your handicrafts.");
+     topWa.href = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent("Namaste GHK! I would like to inquire about your handicrafts.")}`;
     }
 
     // Display products inside <div id="product-grid">
@@ -225,7 +225,7 @@
               <p style="font-size:14px; color:#6B5B50; margin-bottom:14px; flex:1;">${p.desc}</p>
               <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:auto;">
                 <strong style="font-size:16px; color:#3B2416;">${p.price}</strong>
-                <a href="https://wa.me{msg}" target="_blank" rel="noopener"
+                <a href="https://wa.me{WHATSAPP_NUMBER}?text=${msg}" target="_blank" rel="noopener"
                    style="background:#236B48; color:#fff; padding:9px 16px; border-radius:999px; text-decoration:none; font-size:13px; font-weight:600;">
                   Buy on WhatsApp
                 </a>
@@ -256,7 +256,7 @@
         const qty = document.getElementById("cust-qty").value.trim();
         const notes = document.getElementById("cust-notes").value.trim();
         const msg = `Namaste GHK! Custom Order:\n*Name:* ${name}\n*Category:* ${cat}\n*Qty/Size:* ${qty}\n*Details:* ${notes}`;
-        window.open("https://wa.me" + encodeURIComponent(msg), "_blank", "noopener");
+        window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
       });
     }
 
