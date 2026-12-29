@@ -153,7 +153,7 @@
 
   <script>
     // 1. Replace with your Nepal WhatsApp number (977 + 10 digits)
-    // 1. Your Nepal WhatsApp number (977 + 10 digits, no + or spaces)
+    const WHATSAPP_NUMBER = "97798XXXXXXXX";
     const WHATSAPP_NUMBER = "9779841348060";
 
     // 2. EDIT YOUR 5 PRODUCTS HERE (name, price, photo filename, and description)
@@ -258,7 +258,6 @@
         const notes = document.getElementById("cust-notes").value.trim();
         const msg = `Namaste GHK! Custom Order:\n*Name:* ${name}\n*Category:* ${cat}\n*Qty/Size:* ${qty}\n*Details:* ${notes}`;
         window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
-        window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
       });
     }
 
