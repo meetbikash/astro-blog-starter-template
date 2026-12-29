@@ -153,15 +153,15 @@
     <nav>
       <a href="index.html#categories">Categories</a>
       <a href="index.html#catalogue">Catalogue &amp; Prices</a>
-      <a href="index.html#custom">Custom Orders</a>
-      <a href="index.html#craft">Our Craft</a>
+      <a href="index.html#custom-order">Custom Orders</a>
+      <a href="index.html#heritage">Our Craft</a>
       <a href="index.html#faq">FAQ</a>
       <a href="contact.html" class="active">Contact</a>
     </nav>
 
     <div class="header-actions">
       <!-- Replace 97798XXXXXXXX with your actual WhatsApp number -->
-      <a href="https://wa.me" target="_blank" class="btn-whatsapp">WhatsApp</a>
+  <a href="https://wa.me." target="_blank" rel="noopener" class="btn-whatsapp">WhatsApp</a>
     </div>
   </header>
 
@@ -259,7 +259,7 @@
 
       const text = `Namaste GHK!%0A*Name:* ${encodeURIComponent(name)}%0A*Contact:* ${encodeURIComponent(contact)}%0A*Inquiry:* ${encodeURIComponent(topic)}%0A*Message:* ${encodeURIComponent(message)}`;
       // Replace 97798XXXXXXXX with your WhatsApp number (with country code, no +)
-      window.open(`https://wa.me{text}`, '_blank');
+      window.open("https://wa.me" + text, "_blank", "noopener");
     }
   </script>
 
