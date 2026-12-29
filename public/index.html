@@ -152,6 +152,7 @@
   </footer>
 
   <script>
+    // 1. Replace with your Nepal WhatsApp number (977 + 10 digits)
     // 1. Your Nepal WhatsApp number (977 + 10 digits, no + or spaces)
     const WHATSAPP_NUMBER = "9779841348060";
 
@@ -202,7 +203,7 @@
     // Connect top green WhatsApp button
     const topWa = document.getElementById("top-wa-link");
     if (topWa) {
-     topWa.href = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent("Namaste GHK! I would like to inquire about your handicrafts.")}`;
+      topWa.href = `https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent("Namaste GHK! I would like to inquire about your handicrafts.")}`;
     }
 
     // Display products inside <div id="product-grid">
@@ -256,6 +257,7 @@
         const qty = document.getElementById("cust-qty").value.trim();
         const notes = document.getElementById("cust-notes").value.trim();
         const msg = `Namaste GHK! Custom Order:\n*Name:* ${name}\n*Category:* ${cat}\n*Qty/Size:* ${qty}\n*Details:* ${notes}`;
+        window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
         window.open(`https://wa.me{WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
       });
     }
@@ -264,4 +266,4 @@
   </script>
 </body>
 </html>
-
+~
